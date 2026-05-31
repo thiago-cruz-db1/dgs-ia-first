@@ -1,0 +1,320 @@
+{
+  "top_k": 4,
+  "resumo": {
+    "FALHA": 4,
+    "OK": 3,
+    "SEM-COBERTURA": 1
+  },
+  "testes": [
+    {
+      "id": "T1",
+      "pergunta": "Qual o prazo de devolução de mercadoria?",
+      "esperados": [
+        "POL-001-A",
+        "POL-001-B"
+      ],
+      "aceitaveis": [
+        "POL-001-C"
+      ],
+      "recuperados": [
+        {
+          "ref": "POL-001-C",
+          "doc": "POL-001",
+          "secao": "3.3",
+          "similaridade": 0.6501
+        },
+        {
+          "ref": "POL-001-D",
+          "doc": "POL-001",
+          "secao": "3.5",
+          "similaridade": 0.6048
+        },
+        {
+          "ref": "FAQ#Item 22",
+          "doc": "FAQ",
+          "secao": "Item 22",
+          "similaridade": 0.5156
+        },
+        {
+          "ref": "POL-001#2",
+          "doc": "POL-001",
+          "secao": "2",
+          "similaridade": 0.5127
+        }
+      ],
+      "encontrados": [],
+      "status": "FALHA"
+    },
+    {
+      "id": "T2",
+      "pergunta": "Posso devolver carga perigosa?",
+      "esperados": [
+        "POL-001-B"
+      ],
+      "aceitaveis": [
+        "FAQ-03",
+        "POL-001-A"
+      ],
+      "recuperados": [
+        {
+          "ref": "FAQ#Item 22",
+          "doc": "FAQ",
+          "secao": "Item 22",
+          "similaridade": 0.6275
+        },
+        {
+          "ref": "FAQ-38",
+          "doc": "FAQ",
+          "secao": "Item 38",
+          "similaridade": 0.5573
+        },
+        {
+          "ref": "FAQ-03",
+          "doc": "FAQ",
+          "secao": "Item 3",
+          "similaridade": 0.5308
+        },
+        {
+          "ref": "PROC-042#4",
+          "doc": "PROC-042",
+          "secao": "4",
+          "similaridade": 0.519
+        }
+      ],
+      "encontrados": [],
+      "status": "FALHA"
+    },
+    {
+      "id": "T3",
+      "pergunta": "Qual o SLA do cliente Gold?",
+      "esperados": [
+        "SLA-2024-B"
+      ],
+      "aceitaveis": [
+        "SLA-2024-A",
+        "SLA-2024-C"
+      ],
+      "recuperados": [
+        {
+          "ref": "SLA-2024#5",
+          "doc": "SLA-2024",
+          "secao": "5",
+          "similaridade": 0.6348
+        },
+        {
+          "ref": "SLA-2024-E",
+          "doc": "SLA-2024",
+          "secao": "4",
+          "similaridade": 0.5818
+        },
+        {
+          "ref": "FAQ#Item 41",
+          "doc": "FAQ",
+          "secao": "Item 41",
+          "similaridade": 0.554
+        },
+        {
+          "ref": "FAQ-15",
+          "doc": "FAQ",
+          "secao": "Item 15",
+          "similaridade": 0.551
+        }
+      ],
+      "encontrados": [],
+      "status": "FALHA"
+    },
+    {
+      "id": "T4",
+      "pergunta": "Qual o SLA do cliente Platinum?",
+      "esperados": [
+        "SLA-2024-A"
+      ],
+      "aceitaveis": [
+        "FAQ-15"
+      ],
+      "recuperados": [
+        {
+          "ref": "FAQ-15",
+          "doc": "FAQ",
+          "secao": "Item 15",
+          "similaridade": 0.6103
+        },
+        {
+          "ref": "SLA-2024#5",
+          "doc": "SLA-2024",
+          "secao": "5",
+          "similaridade": 0.5786
+        },
+        {
+          "ref": "SLA-2024#preambulo",
+          "doc": "SLA-2024",
+          "secao": "preambulo",
+          "similaridade": 0.5427
+        },
+        {
+          "ref": "SLA-2024-A",
+          "doc": "SLA-2024",
+          "secao": "1",
+          "similaridade": 0.5283
+        }
+      ],
+      "encontrados": [
+        "SLA-2024-A"
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "T5",
+      "pergunta": "Quanto custa o frete para 600kg para Manaus?",
+      "esperados": [
+        "PROC-042v2-B",
+        "PROC-042v2-A"
+      ],
+      "aceitaveis": [
+        "PROC-042-B"
+      ],
+      "recuperados": [
+        {
+          "ref": "FAQ-08",
+          "doc": "FAQ",
+          "secao": "Item 8",
+          "similaridade": 0.5464
+        },
+        {
+          "ref": "PROC-042#1",
+          "doc": "PROC-042",
+          "secao": "1",
+          "similaridade": 0.5277
+        },
+        {
+          "ref": "FAQ#Item 27",
+          "doc": "FAQ",
+          "secao": "Item 27",
+          "similaridade": 0.5268
+        },
+        {
+          "ref": "PROC-042-A",
+          "doc": "PROC-042",
+          "secao": "2",
+          "similaridade": 0.5265
+        }
+      ],
+      "encontrados": [],
+      "status": "FALHA"
+    },
+    {
+      "id": "T6",
+      "pergunta": "Qual o multiplicador de frete para o Sudeste?",
+      "esperados": [
+        "PROC-042v2-B"
+      ],
+      "aceitaveis": [
+        "PROC-042-B"
+      ],
+      "recuperados": [
+        {
+          "ref": "PROC-042-B",
+          "doc": "PROC-042",
+          "secao": "2.1",
+          "similaridade": 0.5225
+        },
+        {
+          "ref": "FAQ-08",
+          "doc": "FAQ",
+          "secao": "Item 8",
+          "similaridade": 0.5053
+        },
+        {
+          "ref": "PROC-042v2-B",
+          "doc": "PROC-042-v2",
+          "secao": "2.1",
+          "similaridade": 0.4931
+        },
+        {
+          "ref": "FAQ-03",
+          "doc": "FAQ",
+          "secao": "Item 3",
+          "similaridade": 0.47
+        }
+      ],
+      "encontrados": [
+        "PROC-042v2-B"
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "T7",
+      "pergunta": "O que acontece com carga que chegou danificada?",
+      "esperados": [
+        "FAQ-38"
+      ],
+      "aceitaveis": [],
+      "recuperados": [
+        {
+          "ref": "FAQ-38",
+          "doc": "FAQ",
+          "secao": "Item 38",
+          "similaridade": 0.6736
+        },
+        {
+          "ref": "FAQ#Item 22",
+          "doc": "FAQ",
+          "secao": "Item 22",
+          "similaridade": 0.5697
+        },
+        {
+          "ref": "FAQ-32",
+          "doc": "FAQ",
+          "secao": "Item 32",
+          "similaridade": 0.519
+        },
+        {
+          "ref": "PROC-042#4",
+          "doc": "PROC-042",
+          "secao": "4",
+          "similaridade": 0.5062
+        }
+      ],
+      "encontrados": [
+        "FAQ-38"
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "T8",
+      "pergunta": "Quanto custa o frete para 300kg para Salvador?",
+      "esperados": [],
+      "aceitaveis": [
+        "PROC-042v2-B"
+      ],
+      "recuperados": [
+        {
+          "ref": "FAQ#Item 27",
+          "doc": "FAQ",
+          "secao": "Item 27",
+          "similaridade": 0.5213
+        },
+        {
+          "ref": "PROC-042-C",
+          "doc": "PROC-042",
+          "secao": "3",
+          "similaridade": 0.4928
+        },
+        {
+          "ref": "FAQ-08",
+          "doc": "FAQ",
+          "secao": "Item 8",
+          "similaridade": 0.492
+        },
+        {
+          "ref": "PROC-042#1",
+          "doc": "PROC-042",
+          "secao": "1",
+          "similaridade": 0.4891
+        }
+      ],
+      "encontrados": [],
+      "status": "SEM-COBERTURA"
+    }
+  ]
+}

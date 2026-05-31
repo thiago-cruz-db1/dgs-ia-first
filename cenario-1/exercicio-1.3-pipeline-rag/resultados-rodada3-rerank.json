@@ -1,0 +1,373 @@
+{
+  "top_k": 5,
+  "resumo": {
+    "PARCIAL": 2,
+    "FALHA": 2,
+    "OK": 3,
+    "SEM-COBERTURA": 1
+  },
+  "testes": [
+    {
+      "id": "T1",
+      "pergunta": "Qual o prazo de devolução de mercadoria?",
+      "esperados": [
+        "POL-001-A",
+        "POL-001-B"
+      ],
+      "aceitaveis": [
+        "POL-001-C"
+      ],
+      "recuperados": [
+        {
+          "ref": "POL-001-A",
+          "doc": "POL-001",
+          "secao": "3.1",
+          "similaridade": 0.6894
+        },
+        {
+          "ref": "POL-001-D",
+          "doc": "POL-001",
+          "secao": "3.5",
+          "similaridade": 0.6024
+        },
+        {
+          "ref": "PROC-042v2-C",
+          "doc": "PROC-042-v2",
+          "secao": "3",
+          "similaridade": 0.5872
+        },
+        {
+          "ref": "POL-001#2",
+          "doc": "POL-001",
+          "secao": "2",
+          "similaridade": 0.5855
+        },
+        {
+          "ref": "POL-001-C",
+          "doc": "POL-001",
+          "secao": "3.3",
+          "similaridade": 0.5791
+        }
+      ],
+      "encontrados": [
+        "POL-001-A"
+      ],
+      "status": "PARCIAL"
+    },
+    {
+      "id": "T2",
+      "pergunta": "Posso devolver carga perigosa?",
+      "esperados": [
+        "POL-001-B"
+      ],
+      "aceitaveis": [
+        "FAQ-03",
+        "POL-001-A"
+      ],
+      "recuperados": [
+        {
+          "ref": "FAQ-38",
+          "doc": "FAQ",
+          "secao": "Item 38",
+          "similaridade": 0.5582
+        },
+        {
+          "ref": "PROC-042v2-D",
+          "doc": "PROC-042-v2",
+          "secao": "4",
+          "similaridade": 0.4526
+        },
+        {
+          "ref": "POL-001-D",
+          "doc": "POL-001",
+          "secao": "3.5",
+          "similaridade": 0.4515
+        },
+        {
+          "ref": "FAQ-03",
+          "doc": "FAQ",
+          "secao": "Item 3",
+          "similaridade": 0.5057
+        },
+        {
+          "ref": "SLA-2024-D",
+          "doc": "SLA-2024",
+          "secao": "3",
+          "similaridade": 0.4245
+        }
+      ],
+      "encontrados": [],
+      "status": "FALHA"
+    },
+    {
+      "id": "T3",
+      "pergunta": "Qual o SLA do cliente Gold?",
+      "esperados": [
+        "SLA-2024-B"
+      ],
+      "aceitaveis": [
+        "SLA-2024-A",
+        "SLA-2024-C"
+      ],
+      "recuperados": [
+        {
+          "ref": "SLA-2024-A",
+          "doc": "SLA-2024",
+          "secao": "1",
+          "similaridade": 0.5109
+        },
+        {
+          "ref": "SLA-2024-E",
+          "doc": "SLA-2024",
+          "secao": "4",
+          "similaridade": 0.474
+        },
+        {
+          "ref": "SLA-2024#5",
+          "doc": "SLA-2024",
+          "secao": "5",
+          "similaridade": 0.4419
+        },
+        {
+          "ref": "FAQ-15",
+          "doc": "FAQ",
+          "secao": "Item 15",
+          "similaridade": 0.4558
+        },
+        {
+          "ref": "SLA-2024#preambulo",
+          "doc": "SLA-2024",
+          "secao": "preambulo",
+          "similaridade": 0.3708
+        }
+      ],
+      "encontrados": [],
+      "status": "FALHA"
+    },
+    {
+      "id": "T4",
+      "pergunta": "Qual o SLA do cliente Platinum?",
+      "esperados": [
+        "SLA-2024-A"
+      ],
+      "aceitaveis": [
+        "FAQ-15"
+      ],
+      "recuperados": [
+        {
+          "ref": "FAQ-15",
+          "doc": "FAQ",
+          "secao": "Item 15",
+          "similaridade": 0.6919
+        },
+        {
+          "ref": "SLA-2024-A",
+          "doc": "SLA-2024",
+          "secao": "1",
+          "similaridade": 0.5302
+        },
+        {
+          "ref": "SLA-2024#preambulo",
+          "doc": "SLA-2024",
+          "secao": "preambulo",
+          "similaridade": 0.4478
+        },
+        {
+          "ref": "SLA-2024#5",
+          "doc": "SLA-2024",
+          "secao": "5",
+          "similaridade": 0.3876
+        },
+        {
+          "ref": "SLA-2024-E",
+          "doc": "SLA-2024",
+          "secao": "4",
+          "similaridade": 0.3764
+        }
+      ],
+      "encontrados": [
+        "SLA-2024-A"
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "T5",
+      "pergunta": "Quanto custa o frete para 600kg para Manaus?",
+      "esperados": [
+        "PROC-042v2-B",
+        "PROC-042v2-A"
+      ],
+      "aceitaveis": [
+        "PROC-042-B"
+      ],
+      "recuperados": [
+        {
+          "ref": "PROC-042v2-A",
+          "doc": "PROC-042-v2",
+          "secao": "2",
+          "similaridade": 0.4693
+        },
+        {
+          "ref": "PROC-042v2-D",
+          "doc": "PROC-042-v2",
+          "secao": "4",
+          "similaridade": 0.4063
+        },
+        {
+          "ref": "PROC-042-v2#1",
+          "doc": "PROC-042-v2",
+          "secao": "1",
+          "similaridade": 0.3459
+        },
+        {
+          "ref": "SLA-2024-A",
+          "doc": "SLA-2024",
+          "secao": "1",
+          "similaridade": 0.264
+        },
+        {
+          "ref": "POL-001-D",
+          "doc": "POL-001",
+          "secao": "3.5",
+          "similaridade": 0.2422
+        }
+      ],
+      "encontrados": [
+        "PROC-042v2-A"
+      ],
+      "status": "PARCIAL"
+    },
+    {
+      "id": "T6",
+      "pergunta": "Qual o multiplicador de frete para o Sudeste?",
+      "esperados": [
+        "PROC-042v2-B"
+      ],
+      "aceitaveis": [
+        "PROC-042-B"
+      ],
+      "recuperados": [
+        {
+          "ref": "PROC-042v2-B",
+          "doc": "PROC-042-v2",
+          "secao": "2.1",
+          "similaridade": 0.5837
+        },
+        {
+          "ref": "PROC-042-v2#1",
+          "doc": "PROC-042-v2",
+          "secao": "1",
+          "similaridade": 0.4551
+        },
+        {
+          "ref": "PROC-042v2-A",
+          "doc": "PROC-042-v2",
+          "secao": "2",
+          "similaridade": 0.4379
+        },
+        {
+          "ref": "PROC-042v2-E",
+          "doc": "PROC-042-v2",
+          "secao": "5",
+          "similaridade": 0.3771
+        },
+        {
+          "ref": "FAQ-08",
+          "doc": "FAQ",
+          "secao": "Item 8",
+          "similaridade": 0.436
+        }
+      ],
+      "encontrados": [
+        "PROC-042v2-B"
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "T7",
+      "pergunta": "O que acontece com carga que chegou danificada?",
+      "esperados": [
+        "FAQ-38"
+      ],
+      "aceitaveis": [],
+      "recuperados": [
+        {
+          "ref": "FAQ-38",
+          "doc": "FAQ",
+          "secao": "Item 38",
+          "similaridade": 0.5627
+        },
+        {
+          "ref": "POL-001-B",
+          "doc": "POL-001",
+          "secao": "3.2",
+          "similaridade": 0.4645
+        },
+        {
+          "ref": "POL-001-D",
+          "doc": "POL-001",
+          "secao": "3.5",
+          "similaridade": 0.4005
+        },
+        {
+          "ref": "POL-001#3.4",
+          "doc": "POL-001",
+          "secao": "3.4",
+          "similaridade": 0.3813
+        },
+        {
+          "ref": "PROC-042v2-D",
+          "doc": "PROC-042-v2",
+          "secao": "4",
+          "similaridade": 0.381
+        }
+      ],
+      "encontrados": [
+        "FAQ-38"
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "T8",
+      "pergunta": "Quanto custa o frete para 300kg para Salvador?",
+      "esperados": [],
+      "aceitaveis": [
+        "PROC-042v2-B"
+      ],
+      "recuperados": [
+        {
+          "ref": "PROC-042v2-A",
+          "doc": "PROC-042-v2",
+          "secao": "2",
+          "similaridade": 0.475
+        },
+        {
+          "ref": "PROC-042v2-D",
+          "doc": "PROC-042-v2",
+          "secao": "4",
+          "similaridade": 0.4165
+        },
+        {
+          "ref": "PROC-042-v2#1",
+          "doc": "PROC-042-v2",
+          "secao": "1",
+          "similaridade": 0.3936
+        },
+        {
+          "ref": "POL-001-D",
+          "doc": "POL-001",
+          "secao": "3.5",
+          "similaridade": 0.2518
+        },
+        {
+          "ref": "POL-001#3.4",
+          "doc": "POL-001",
+          "secao": "3.4",
+          "similaridade": 0.2443
+        }
+      ],
+      "encontrados": [],
+      "status": "SEM-COBERTURA"
+    }
+  ]
+}

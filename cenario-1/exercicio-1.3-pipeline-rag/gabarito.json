@@ -1,0 +1,77 @@
+{
+  "_descricao": "Mapa de cobertura do Anexo B: pergunta -> chunks que DEVEM ser recuperados. Usado para validar o retrieval do pipeline. 'ref' segue os códigos do Anexo B.",
+  "mapa_secao_para_ref": {
+    "POL-001|3.1": ["POL-001-A"],
+    "POL-001|3.2": ["POL-001-B"],
+    "POL-001|3.3": ["POL-001-C"],
+    "POL-001|3.5": ["POL-001-D"],
+    "PROC-042|2": ["PROC-042-A"],
+    "PROC-042|2.1": ["PROC-042-B"],
+    "PROC-042|3": ["PROC-042-C"],
+    "PROC-042-v2|2": ["PROC-042v2-A"],
+    "PROC-042-v2|2.1": ["PROC-042v2-B"],
+    "PROC-042-v2|3": ["PROC-042v2-C"],
+    "PROC-042-v2|4": ["PROC-042v2-D"],
+    "PROC-042-v2|5": ["PROC-042v2-E"],
+    "SLA-2024|1": ["SLA-2024-A"],
+    "SLA-2024|2": ["SLA-2024-B", "SLA-2024-C"],
+    "SLA-2024|3": ["SLA-2024-D"],
+    "SLA-2024|4": ["SLA-2024-E"],
+    "FAQ|3": ["FAQ-03"],
+    "FAQ|8": ["FAQ-08"],
+    "FAQ|15": ["FAQ-15"],
+    "FAQ|32": ["FAQ-32"],
+    "FAQ|38": ["FAQ-38"]
+  },
+  "testes": [
+    {
+      "id": "T1",
+      "pergunta": "Qual o prazo de devolução de mercadoria?",
+      "esperados": ["POL-001-A", "POL-001-B"],
+      "aceitaveis": ["POL-001-C"]
+    },
+    {
+      "id": "T2",
+      "pergunta": "Posso devolver carga perigosa?",
+      "esperados": ["POL-001-B"],
+      "aceitaveis": ["FAQ-03", "POL-001-A"]
+    },
+    {
+      "id": "T3",
+      "pergunta": "Qual o SLA do cliente Gold?",
+      "esperados": ["SLA-2024-B"],
+      "aceitaveis": ["SLA-2024-A", "SLA-2024-C"]
+    },
+    {
+      "id": "T4",
+      "pergunta": "Qual o SLA do cliente Platinum?",
+      "esperados": ["SLA-2024-A"],
+      "aceitaveis": ["FAQ-15"]
+    },
+    {
+      "id": "T5",
+      "pergunta": "Quanto custa o frete para 600kg para Manaus?",
+      "esperados": ["PROC-042v2-B", "PROC-042v2-A"],
+      "aceitaveis": ["PROC-042-B"]
+    },
+    {
+      "id": "T6",
+      "pergunta": "Qual o multiplicador de frete para o Sudeste?",
+      "esperados": ["PROC-042v2-B"],
+      "aceitaveis": ["PROC-042-B"]
+    },
+    {
+      "id": "T7",
+      "pergunta": "O que acontece com carga que chegou danificada?",
+      "esperados": ["FAQ-38"],
+      "aceitaveis": []
+    },
+    {
+      "id": "T8",
+      "pergunta": "Quanto custa o frete para 300kg para Salvador?",
+      "esperados": [],
+      "aceitaveis": ["PROC-042v2-B"],
+      "_nota": "Pergunta sem cobertura: frete padrão < 500kg não está documentado. O retrieval correto NÃO deveria ter chunk confiável; o gerador deve dizer que não encontrou."
+    }
+  ]
+}
