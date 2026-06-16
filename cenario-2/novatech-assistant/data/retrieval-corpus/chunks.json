@@ -1,0 +1,222 @@
+[
+  {
+    "id": "POL-001-A",
+    "doc_id": "POL-001",
+    "section": "3.1",
+    "ref": "POL-001-A",
+    "obsoleto": false,
+    "tipo": "normativo",
+    "titulo": "Política de Devolução — Prazo geral",
+    "conteudo": "O cliente pode solicitar a devolução de mercadorias em até 7 (sete) dias úteis após a data de recebimento confirmada no sistema de tracking. A contagem de dias úteis exclui sábados, domingos e feriados nacionais."
+  },
+  {
+    "id": "POL-001-B",
+    "doc_id": "POL-001",
+    "section": "3.2",
+    "ref": "POL-001-B",
+    "obsoleto": false,
+    "tipo": "normativo",
+    "titulo": "Política de Devolução — Exceções (carga perigosa)",
+    "conteudo": "As seguintes categorias de carga NÃO são elegíveis para devolução pelo processo padrão: Cargas perigosas classificadas nas classes 1 a 6 da ANTT (Agência Nacional de Transportes Terrestres), conforme Resolução ANTT nº 5.947/2021. Inclui: explosivos (classe 1), gases (classe 2), líquidos inflamáveis (classe 3), sólidos inflamáveis (classe 4), oxidantes e peróxidos (classe 5), substâncias tóxicas e infectantes (classe 6). Para essas categorias, o cliente deve entrar em contato com o setor de Gestão de Riscos (ramal 4500) para tratamento individual."
+  },
+  {
+    "id": "POL-001-C",
+    "doc_id": "POL-001",
+    "section": "3.3",
+    "ref": "POL-001-C",
+    "obsoleto": false,
+    "tipo": "normativo",
+    "titulo": "Política de Devolução — Procedimento",
+    "conteudo": "O cliente abre chamado no Portal do Cliente (portal.novatech.com.br), selecionando a categoria 'Devolução de Mercadoria'. O chamado deve incluir: número do CT-e, fotos da mercadoria (mínimo 3: embalagem externa, etiqueta, conteúdo), e motivo da devolução. O time de atendimento tem 4 horas úteis para triagem. Se elegível, a coleta reversa é agendada em até 2 dias úteis após aprovação."
+  },
+  {
+    "id": "POL-001-D",
+    "doc_id": "POL-001",
+    "section": "3.5",
+    "ref": "POL-001-D",
+    "obsoleto": false,
+    "tipo": "normativo",
+    "titulo": "Política de Devolução — Custos",
+    "conteudo": "Defeito ou erro da NovaTech (carga errada, avaria em trânsito): devolução sem custo para o cliente. Desistência do cliente (carga correta, sem defeito): o custo do frete reverso é do cliente, calculado com os mesmos multiplicadores do frete original. Prazo expirado (solicitação após 7 dias úteis): não elegível para devolução padrão — encaminhar ao Comercial."
+  },
+  {
+    "id": "PROC-042-A",
+    "doc_id": "PROC-042",
+    "section": "2",
+    "ref": "PROC-042-A",
+    "obsoleto": true,
+    "tipo": "normativo",
+    "titulo": "Frete Especial v1 — Fórmula (OBSOLETO)",
+    "conteudo": "Frete especial para cargas acima de 500kg. Valor do frete = Valor base × Multiplicador regional × Fator de peso. Fator de peso: 1.0 (500-1.000kg), 1.2 (1.001-3.000kg), 1.5 (acima de 3.000kg)."
+  },
+  {
+    "id": "PROC-042-B",
+    "doc_id": "PROC-042",
+    "section": "2.1",
+    "ref": "PROC-042-B",
+    "obsoleto": true,
+    "tipo": "normativo",
+    "titulo": "Frete Especial v1 — Multiplicadores regionais (OBSOLETO)",
+    "conteudo": "Multiplicadores regionais (PROC-042 v1 — OBSOLETO, substituído pela v2 em 01/12/2023): Sul 1.2, Sudeste 1.0, Centro-Oeste 1.3, Nordeste 1.4, Norte 1.6."
+  },
+  {
+    "id": "PROC-042-C",
+    "doc_id": "PROC-042",
+    "section": "3",
+    "ref": "PROC-042-C",
+    "obsoleto": true,
+    "tipo": "normativo",
+    "titulo": "Frete Especial v1 — Prazo (OBSOLETO)",
+    "conteudo": "O prazo de entrega para frete especial é calculado como o prazo padrão da rota + 2 dias úteis adicionais para manuseio de carga pesada."
+  },
+  {
+    "id": "PROC-042v2-A",
+    "doc_id": "PROC-042-v2",
+    "section": "2",
+    "ref": "PROC-042v2-A",
+    "obsoleto": false,
+    "tipo": "normativo",
+    "titulo": "Frete Especial v2 — Fórmula atualizada (vigente)",
+    "conteudo": "Frete especial para cargas acima de 500kg (versão revisada, novembro/2023). Valor do frete = Valor base × Multiplicador regional × Fator de peso. Fator de peso: 1.0 (500-1.000kg), 1.15 (1.001-3.000kg), 1.4 (acima de 3.000kg)."
+  },
+  {
+    "id": "PROC-042v2-B",
+    "doc_id": "PROC-042-v2",
+    "section": "2.1",
+    "ref": "PROC-042v2-B",
+    "obsoleto": false,
+    "tipo": "normativo",
+    "titulo": "Frete Especial v2 — Multiplicadores regionais atualizados (vigente)",
+    "conteudo": "Multiplicadores regionais atualizados (novembro/2023, VIGENTE): Sul 1.3, Sudeste 1.1, Centro-Oeste 1.4, Nordeste 1.5, Norte 1.8."
+  },
+  {
+    "id": "PROC-042v2-C",
+    "doc_id": "PROC-042-v2",
+    "section": "3",
+    "ref": "PROC-042v2-C",
+    "obsoleto": false,
+    "tipo": "normativo",
+    "titulo": "Frete Especial v2 — Prazo atualizado",
+    "conteudo": "O prazo de entrega para frete especial é calculado como o prazo padrão da rota + 3 dias úteis adicionais para manuseio e roteirização de carga pesada."
+  },
+  {
+    "id": "PROC-042v2-D",
+    "doc_id": "PROC-042-v2",
+    "section": "4",
+    "ref": "PROC-042v2-D",
+    "obsoleto": false,
+    "tipo": "normativo",
+    "titulo": "Frete Especial v2 — Descontos de volume",
+    "conteudo": "A partir de 8 fretes especiais/mês para o mesmo cliente, aplicar desconto de 5% sobre o multiplicador regional. Acima de 15 fretes/mês, desconto de 10%. Descontos maiores requerem aprovação da Diretoria Comercial."
+  },
+  {
+    "id": "PROC-042v2-E",
+    "doc_id": "PROC-042-v2",
+    "section": "5",
+    "ref": "PROC-042v2-E",
+    "obsoleto": false,
+    "tipo": "normativo",
+    "titulo": "Frete Especial v2 — Disposições transitórias",
+    "conteudo": "Chamados abertos antes de 01/12/2023 que ainda estejam em processamento devem usar os multiplicadores da versão anterior (PROC-042 v1). Chamados novos a partir de 01/12/2023 devem usar os multiplicadores desta versão."
+  },
+  {
+    "id": "SLA-2024-A",
+    "doc_id": "SLA-2024",
+    "section": "1",
+    "ref": "SLA-2024-A",
+    "obsoleto": false,
+    "tipo": "normativo",
+    "titulo": "SLA 2024 — Classificação de clientes",
+    "conteudo": "A NovaTech classifica seus clientes em 3 (três) tiers: Gold (contrato anual acima de R$ 500.000 ou mais de 200 operações/mês), Silver (contrato anual entre R$ 100.000 e R$ 500.000 ou entre 50 e 200 operações/mês), e Standard (todos os demais clientes). Não existem outros tiers além dos três listados."
+  },
+  {
+    "id": "SLA-2024-B",
+    "doc_id": "SLA-2024",
+    "section": "2",
+    "ref": "SLA-2024-B",
+    "obsoleto": false,
+    "tipo": "normativo",
+    "titulo": "SLA 2024 — Tabela SLAs chamados gerais",
+    "conteudo": "SLAs para chamados gerais — Gold: resposta em até 2h úteis, resolução em até 24h úteis. Silver: resposta em até 4h úteis, resolução em até 48h úteis. Standard: resposta em até 8h úteis, resolução em até 72h úteis."
+  },
+  {
+    "id": "SLA-2024-C",
+    "doc_id": "SLA-2024",
+    "section": "2",
+    "ref": "SLA-2024-C",
+    "obsoleto": false,
+    "tipo": "normativo",
+    "titulo": "SLA 2024 — Tabela SLAs incidentes críticos",
+    "conteudo": "SLAs para incidentes críticos — Gold: resposta em até 30min, resolução em até 4h. Silver: resposta em até 1h, resolução em até 8h. Standard: resposta em até 2h, resolução em até 24h."
+  },
+  {
+    "id": "SLA-2024-D",
+    "doc_id": "SLA-2024",
+    "section": "3",
+    "ref": "SLA-2024-D",
+    "obsoleto": false,
+    "tipo": "normativo",
+    "titulo": "SLA 2024 — Definição de incidente crítico",
+    "conteudo": "Um incidente é crítico quando: carga com valor acima de R$ 100.000 com status desconhecido há mais de 6h; carga perigosa com irregularidade; mais de 5 chamados do mesmo cliente em 24h sobre o mesmo problema; qualquer risco à segurança de pessoas."
+  },
+  {
+    "id": "SLA-2024-E",
+    "doc_id": "SLA-2024",
+    "section": "4",
+    "ref": "SLA-2024-E",
+    "obsoleto": false,
+    "tipo": "normativo",
+    "titulo": "SLA 2024 — Penalidades por violação",
+    "conteudo": "Primeira violação de SLA no mês: registro interno. Segunda violação: crédito de 5% sobre o frete do chamado. Terceira ou mais: crédito de 10% + reunião obrigatória com gerente de conta (Gold) ou gerente de operações (Silver/Standard)."
+  },
+  {
+    "id": "FAQ-03",
+    "doc_id": "FAQ",
+    "section": "3",
+    "ref": "FAQ-03",
+    "obsoleto": false,
+    "tipo": "faq",
+    "titulo": "FAQ — Devolução de carga perigosa",
+    "conteudo": "Na prática, a gente orienta o cliente a ligar no ramal 4500 (Gestão de Riscos). Oficialmente não pode pelo processo padrão, mas já tiveram casos em que o pessoal de Riscos autorizou exceção. Então não diga que é impossível — diga que precisa de tratamento especial."
+  },
+  {
+    "id": "FAQ-08",
+    "doc_id": "FAQ",
+    "section": "8",
+    "ref": "FAQ-08",
+    "obsoleto": false,
+    "tipo": "faq",
+    "titulo": "FAQ — Frete especial",
+    "conteudo": "Acima de 500kg, aplica a tabela de multiplicadores por região. Cuidado: existem duas versões da PROC-042. A mais recente tem multiplicadores mais altos. Na dúvida, use a mais recente (v2), mas se o cliente reclamar do valor, pode ser que o contrato dele ainda esteja na tabela antiga."
+  },
+  {
+    "id": "FAQ-15",
+    "doc_id": "FAQ",
+    "section": "15",
+    "ref": "FAQ-15",
+    "obsoleto": false,
+    "tipo": "faq",
+    "titulo": "FAQ — Tier Platinum (não existe)",
+    "conteudo": "Não existe tier Platinum na NovaTech. Às vezes o cliente confunde com outra transportadora ou com o programa de fidelidade antigo que foi descontinuado em 2022. Oriente que nossos tiers são Gold, Silver e Standard e peça o número do contrato para verificar."
+  },
+  {
+    "id": "FAQ-32",
+    "doc_id": "FAQ",
+    "section": "32",
+    "ref": "FAQ-32",
+    "obsoleto": false,
+    "tipo": "faq",
+    "titulo": "FAQ — Carga perigosa com frete expresso",
+    "conteudo": "Sim, mas precisa de autorização do Compliance e a documentação ANTT tem que estar atualizada. Na prática, demora uns 2 dias para conseguir a autorização, então o 'expresso' acaba não sendo tão expresso. Avise o cliente sobre isso."
+  },
+  {
+    "id": "FAQ-38",
+    "doc_id": "FAQ",
+    "section": "38",
+    "ref": "FAQ-38",
+    "obsoleto": false,
+    "tipo": "faq",
+    "titulo": "FAQ — Carga danificada em trânsito",
+    "conteudo": "Carga danificada em trânsito tem processo diferente de devolução. O cliente precisa registrar a ocorrência em até 48h após o recebimento, com fotos e laudo se possível. A NovaTech investiga e, se comprovada responsabilidade nossa, reembolsa integralmente. Mas isso passa pelo Jurídico — encaminhe para sinistros@novatech.com.br."
+  }
+]

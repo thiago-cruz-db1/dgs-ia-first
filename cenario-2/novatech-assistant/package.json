@@ -1,0 +1,28 @@
+{
+  "name": "novatech-assistant",
+  "version": "0.1.0",
+  "description": "AI assistant for NovaTech customer support — Azure Functions backend",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src --ext .ts",
+    "start:func": "func start"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.0.0",
+    "@azure/search-documents": "^12.0.0",
+    "openai": "^4.0.0",
+    "pino": "^9.0.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "msw": "^2.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "./src",
+        "./specs",
+        "./skills",
+        "./docs/adr",
+        "./prompts"
+      ],
+      "_scope": "read-write — código, specs, skills, ADRs e prompts. Pastas mínimas para o ciclo de desenvolvimento.",
+      "_least_privilege": "NÃO inclui ./docs/novatech nem ./data/retrieval-corpus (documentação de negócio, tratada como read-only via server separado). NÃO inclui ./infra (infra como código, requer revisão manual)."
+    },
+    "filesystem-readonly": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "--readonly",
+        "./docs/novatech",
+        "./data/retrieval-corpus"
+      ],
+      "_scope": "read-only — documentação de negócio NovaTech e corpus de chunks. Agente pode ler para contexto, mas NUNCA escrever.",
+      "_least_privilege": "Escopo restrito às fontes de verdade do domínio. Escrita acidental alteraria a base de conhecimento sem revisão humana (ADR-0003)."
+    },
+    "git": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-git",
+        "--repository",
+        "."
+      ],
+      "_scope": "read — histórico de commits, diffs, branches do repositório local. Necessário para o agente entender contexto de mudanças.",
+      "_least_privilege": "Operações de escrita git (commit, push) são feitas pelo desenvolvedor, não pelo agente. O server git expõe apenas operações de leitura por padrão."
+    },
+    "memory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-memory"
+      ],
+      "_scope": "read-write — grafo persistente de decisões arquiteturais e linguagem ubíqua do projeto (ex: 'cliente Gold = tier acima de R$500k/ano ou 200 ops/mês').",
+      "_least_privilege": "Armazenamento local, sem acesso ao sistema de arquivos nem à rede. Persiste apenas os dados que o agente explicitamente grava."
+    }
+  }
+}
