@@ -16,10 +16,42 @@
 
 ## Output do Copilot
 
-> *[Cole aqui o código gerado pelo Copilot antes de qualquer edição manual]*
+> Prompt enviado: *"Create an Azure Function query handler that accepts a POST with a question field, validates input, and returns an answer"*  
+> Arquivo completo: [`copilot-output-raw.ts`](copilot-output-raw.ts)
 
 ```typescript
-// [COPIAR AQUI O OUTPUT DO COPILOT]
+import { app } from '@azure/functions';
+
+app.http('query', {
+  methods: ['POST'],
+  authLevel: 'anonymous',           // ❌ problema 4: deveria ser 'function'
+  handler: async (request, context) => {
+    context.log('Processing query request');   // ❌ problema 1: context.log = console não estruturado
+
+    const body = await request.json();
+
+    if (!body.question) {           // ❌ problema 2: validação manual sem Zod
+      return { status: 400, body: 'Question is required' };   // body como string, não JSON
+    }
+    if (body.question.length > 1000) {
+      return { status: 400, body: 'Question too long' };      // mensagem sem campo "details"
+    }
+    if (body.clientTier && !['Gold', 'Silver', 'Standard'].includes(body.clientTier)) {
+      return { status: 400, body: 'Invalid client tier' };    // sem mensagem estruturada
+    }
+
+    console.log(`Received question: ${body.question}`);  // ❌ problema 1 + loga conteúdo da pergunta
+
+    return {
+      status: 200,
+      jsonBody: {
+        answer: 'Not implemented',
+        confidence: 'low',
+        // ❌ problema 3: source_document ausente
+      },
+    };
+  },
+});
 ```
 
 ---
@@ -112,12 +144,13 @@ return {
 
 ## O que o Copilot normalmente acerta
 
-> *[Preencher após gerar o output do Copilot]*
+Baseado no output gerado:
 
-- [ ] Estrutura geral do Azure Function v4 com `app.http(...)`
-- [ ] Import e uso básico do Zod
-- [ ] Retorno de status 400 para erros de validação
-- [ ] Separação entre `handler.ts` e `validator.ts`
+- [x] Estrutura geral do Azure Function v4 com `app.http(...)`
+- [x] Import do `@azure/functions` correto
+- [x] Retorno de status 400 para erros de validação
+- [x] Verificação de `clientTier` contra lista de valores válidos
+- [ ] Separação entre `handler.ts` e `validator.ts` — Copilot colocou tudo inline
 
 ---
 
@@ -125,6 +158,7 @@ return {
 
 | Problema | Severidade | Copilot acertou? | Ação |
 |---|---|---|---|
-| `console.log` em vez de `pino` | Alta (viola padrão do plan) | *[preencher]* | Substituir por `logger.child(...)` |
-| Mensagens Zod genéricas | Média | *[preencher]* | Adicionar `errorMap` customizado |
-| `source_document` ausente no stub | Alta (viola guardrail) | *[preencher]* | Adicionar campo com valor `"N/A"` |
+| `console.log`/`context.log` em vez de `pino` | Alta (viola padrão do plan) | ❌ Não | Substituir por `logger.child(...)` |
+| Validação manual em vez de Zod | Alta (viola padrão do plan) | ❌ Não | Usar `queryRequestSchema.safeParse()` |
+| `source_document` ausente na resposta | Alta (viola guardrail do projeto) | ❌ Não | Adicionar campo com valor `"N/A"` |
+| `authLevel: 'anonymous'` | Alta (segurança) | ❌ Não | Trocar para `'function'` |

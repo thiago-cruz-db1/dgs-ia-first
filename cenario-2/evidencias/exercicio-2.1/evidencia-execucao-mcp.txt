@@ -1,0 +1,68 @@
+================================================================
+EVIDENCIA DE ACESSO AOS DADOS - Exercicio 2.1 MCP
+Data/Hora: 2026-06-18T12:37:15.095Z
+Maquina:   DB1G3022
+================================================================
+
+[TESTE A] LISTAR docs/novatech/
+--------------------------------------------------
+  FAQ-atendimento.md
+  POL-001-politica-devolucao.md
+  PROC-042-frete-especial-v1.md
+  PROC-042-v2-frete-especial-revisado.md
+  SLA-2024-tabela-sla-clientes.md
+Total: 5 arquivos
+
+[TESTE A(2)] LER SLA-2024-tabela-sla-clientes.md
+--------------------------------------------------
+# SLA-2024 — Tabela de SLA por Tipo de Cliente
+
+**Versão:** 2024.1
+**Última atualização:** 02/01/2024
+**Responsável:** Diretoria Comercial + Diretoria de Operações
+**Classificação:** Documento contratual — os SLAs listados aqui são compromissos formais com o cliente
+
+## 1. Classificação de clientes
+
+A NovaTech classifica seus clientes em 3 (três) tiers com base no volume mensal de operações e no valor do contrato:
+
+| Tier | Critério de elegibilidade | Revisão |
+|------|--------------------------|---------|
+| Gold | Contrato anual acima de R$ 500.000 OU mais de 200 operações/mês | Semestral |
+|
+[... truncado em 600 chars ...]
+
+[TESTE B] RETRIEVAL - "Qual o multiplicador de frete para o Sudeste?"
+Gabarito Anexo B: chunk esperado = PROC-042v2-B
+--------------------------------------------------
+Total de chunks no corpus: 22
+
+Chunk PROC-042v2-B encontrado: SIM OK
+  ref:      PROC-042v2-B
+  doc_id:   PROC-042-v2
+  titulo:   Frete Especial v2 — Multiplicadores regionais atualizados (vigente)
+  obsoleto: false  <- deve ser false (ADR-0003)
+  conteudo: Multiplicadores regionais atualizados (novembro/2023, VIGENTE): Sul 1.3, Sudeste 1.1, Centro-Oeste 1.4, Nordeste 1.5, Norte 1.8.
+
+PROC-042-B (v1 obsoleta) marcado obsoleto: SIM OK (ADR-0003)
+
+[TESTE B(2)] Armadilha - carga perigosa
+POL-001-B encontrado: SIM OK
+  As seguintes categorias de carga NÃO são elegíveis para devolução pelo processo padrão: Cargas perigosas classificadas nas classes 1 a 6 da ANTT (Agên...
+
+[TESTE C] HISTORICO GIT
+--------------------------------------------------
+7b91573 feat(cenario-2): scaffold novatech-assistant + exercicios Dev 2.1/2.2/2.3
+35439a2 cenario 1 done
+2d3dfbd Cenário 1 (Desenvolvedor): entregáveis de Entendimento e Contexto
+
+Branch atual: cenario-2
+
+================================================================
+RESUMO
+  docs/novatech/         acessivel OK  (5 documentos)
+  data/retrieval-corpus/ acessivel OK  (22 chunks)
+  git history            acessivel OK
+  PROC-042v2-B           recuperado OK  (gabarito Anexo B)
+  PROC-042-B (v1)        obsoleto=true OK  (ADR-0003 respeitada)
+================================================================

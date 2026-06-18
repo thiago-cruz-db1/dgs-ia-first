@@ -21,7 +21,7 @@ Stack relevante: Azure Functions v4, Zod (validação), pino (logging), Vitest (
 ### Tipagem
 
 **DEVE** usar tipos explícitos em assinaturas de funções públicas e exportadas.  
-**NÃO DEVE** usar `any`. Se o tipo é desconhecido, usar `unknown` e fazer narrowing.  
+**NÃO DEVE** usar `any`. Se o tipo é desconhecido, usar `unknown` + narrowing. Para funções de ordem superior (callbacks, wrappers), usar **generics** (`<T>`).  
 **NÃO DEVE** usar cast `as T` sem um type guard real — é suppressor silencioso de erro.
 
 ```typescript
@@ -31,10 +31,18 @@ function parseChunk(raw: unknown): SearchChunk {
   return raw;
 }
 
+// ✅ DO — generic para funções de ordem superior
+export async function withRetry<T>(fn: () => Promise<T>, options: RetryOptions): Promise<T> {
+  // ...
+}
+
 // ❌ DON'T — any esconde o problema
 function parseChunk(raw: any): SearchChunk {
   return raw as SearchChunk; // compilador não verifica nada
 }
+
+// ❌ DON'T — any em função de ordem superior perde o tipo de retorno
+async function retry(fn: any): Promise<any> { /* ... */ }
 ```
 
 ---
@@ -65,6 +73,7 @@ import { logger } from '../../shared/logger.ts';
 **DEVE** usar `pino` via `logger` de `src/shared/logger.ts`.  
 **NUNCA** usar `console.log`, `console.error` ou `console.warn` — não produzem logs estruturados.  
 **DEVE** criar child logger com contexto no início de cada função de entry point.  
+**DEVE** em funções utilitárias reutilizáveis, receber o `service` como parâmetro e criar child logger internamente (`logger.child({ service })`).  
 **NÃO DEVE** logar dados sensíveis (conteúdo de pergunta, dados de cliente) — logar apenas metadados (`queryId`, `confidence`, `duration_ms`).
 
 ```typescript
